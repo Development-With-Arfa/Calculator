@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="calculator">
+            <div class="display-container">
+                <div class="display" id="display">0</div>
+                <button class="copy-btn" id="copy-btn" title="Copy result">📋</button>
+            </div>
+            <div class="buttons">
+                <button class="btn operator" data-action="clear">C</button>
+                <button class="btn operator" data-action="backspace">⌫</button>
+                <button class="btn operator" data-action="percentage">%</button>
+                <button class="btn operator" data-operation="/">/</button>
+
+                <button class="btn digit" data-digit="7">7</button>
+                <button class="btn digit" data-digit="8">8</button>
+                <button class="btn digit" data-digit="9">9</button>
+                <button class="btn operator" data-operation="*">×</button>
+
+                <button class="btn digit" data-digit="4">4</button>
+                <button class="btn digit" data-digit="5">5</button>
+                <button class="btn digit" data-digit="6">6</button>
+                <button class="btn operator" data-operation="-">−</button>
+
+                <button class="btn digit" data-digit="1">1</button>
+                <button class="btn digit" data-digit="2">2</button>
+                <button class="btn digit" data-digit="3">3</button>
+                <button class="btn operator" data-operation="+">+</button>
+
+                <button class="btn digit zero" data-digit="0">0</button>
+                <button class="btn digit" data-digit=".">.</button>
+                <button class="btn operator" data-action="calculate">=</button>
+            </div>
+            <div class="history-panel" id="history-panel">
+                <div class="history-header" id="history-header">
+                    <h3>History</h3>
+                    <span class="history-toggle">▼</span>
+                </div>
+                <div class="history-list-container">
+                    <div class="history-controls">
+                        <button class="clear-history-btn" id="clear-history-btn" title="Clear history">🗑️</button>
+                    </div>
+                    <div class="history-list" id="history-list"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Sound effects -->
+    <audio id="button-sound" preload="auto">
+        <source src="data:audio/mpeg;base64,SUQzBAAAAAABEVRYWFgAAAAtAAADY29tbWVudABCaWdTb3VuZEJhbmsuY29tIC8gTGFTb25vdGhlcXVlLm9yZwBURU5DAAAAHQAAA1N3aXRjaCBQbHVzIMKpIE5DSCBTb2Z0d2FyZQBUSVQyAAAABgAAAzIyMzUAVFNTRQAAAA8AAANMYXZmNTcuODMuMTAwAAAAAAAAAAAAAAD/80DEAAAAA0gAAAAATEFNRTMuMTAwVVVVVVVVVVVVVUxBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQsRbAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQMSkAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV" type="audio/mpeg">
+    </audio>
+    <script src="script.js"></script>
+</body>
+</html>
